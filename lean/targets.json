@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010322-AA0E-ErdosThreeDimensionalUnitDistanceComparison",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "a434a56b2adc2ed3d038da2e148bb15d180db7eb5f7d43951f32ea276f87bb54",
+      "source": {
+        "revision": "a68c04fab0eded461cb5c5ae6d73d38789bb2994",
+        "path": "README.md",
+        "sha256": "f1968bdc05f68934d1112687060aabb9b7edaab9907528b8b7391ed31a2b6ee2",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 103, the displayed comparison after the sentence introducing the three-dimensional case",
+        "prior_credit": "Erdős proves the upper estimate and reports the strengthened lower estimate in 1960. His 1975 article prints the two strict inequalities together."
+      },
+      "reading": {
+        "en": {
+          "statement": "There are constants $c_2,c_3>0$ such that for all sufficiently large $n$, $$c_2n^{4/3}\\log\\log n<f_3(n)<c_3n^{5/3}.$$",
+          "title": "Erdős’s original two-sided comparison for unit distances in three dimensions",
+          "value": "The target preserves the two exponents and both strict inequalities of the original comparison."
+        },
+        "zh": {
+          "statement": "存在常数 $c_2,c_3>0$，使得对所有充分大的 $n$，都有 $$c_2n^{4/3}\\log\\log n<f_3(n)<c_3n^{5/3}.$$",
+          "title": "三维单位距离数的 Erdős 原始双边估计",
+          "value": "目标保留原始比较中的两个指数和两个严格不等号。"
+        }
+      }
+    }
+  }
 }
